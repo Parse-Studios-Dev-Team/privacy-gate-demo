@@ -1,0 +1,74 @@
+[
+  {
+    "id": "txn-001",
+    "date": "2026-01-15",
+    "account_number": "0000-1234",
+    "account_holder": "Jane Example",
+    "merchant": "Fictional Coffee Co",
+    "amount": "4.75",
+    "memo": "Morning latte. Questions to jane.example@email.invalid"
+  },
+  {
+    "id": "txn-002",
+    "date": "2026-01-16",
+    "account_number": "0000-1234",
+    "account_holder": "Jane Example",
+    "merchant": "Made-Up Market",
+    "amount": "86.40",
+    "memo": "Weekly groceries. Call store at (555) 010-4422 if a bag was left behind."
+  },
+  {
+    "id": "txn-003",
+    "date": "2026-01-17",
+    "account_number": "0000-5678",
+    "account_holder": "John Sample",
+    "merchant": "Pretend Transit",
+    "amount": "2.50",
+    "memo": "City bus fare for John Sample"
+  },
+  {
+    "id": "txn-004",
+    "date": "2026-01-18",
+    "account_number": "0000-5678",
+    "account_holder": "John Sample",
+    "merchant": "Example Hardware",
+    "amount": "124.99",
+    "memo": "Replacement hinge. Receipt emailed to john.sample@example.test"
+  },
+  {
+    "id": "txn-005",
+    "date": "2026-01-19",
+    "account_number": "9999-0001",
+    "account_holder": "Alex Demo",
+    "merchant": "Placeholder Pharmacy",
+    "amount": "18.20",
+    "memo": "Vitamins. Refill reminder: 555-010-8899"
+  },
+  {
+    "id": "txn-006",
+    "date": "2026-01-20",
+    "account_number": "0000-1234",
+    "account_holder": "Jane Example",
+    "merchant": "Demo Utilities",
+    "amount": "142.00",
+    "memo": "Electric bill for account 0000-1234"
+  },
+  {
+    "id": "txn-007",
+    "date": "2026-01-21",
+    "account_number": "9999-0001",
+    "account_holder": "Alex Demo",
+    "merchant": "Imaginary Books",
+    "amount": "18.20",
+    "memo": "Paperback order. Support: alex.demo@email.invalid or (555) 010-8899"
+  },
+  {
+    "id": "txn-008",
+    "date": "2026-01-22",
+    "account_number": "0000-5678",
+    "account_holder": "John Sample",
+    "merchant": "Sample Gym",
+    "amount": "49.00",
+    "memo": "Monthly membership. Contact John Sample at 555-010-2211"
+  }
+]
